@@ -1,0 +1,13 @@
+﻿@model User
+@{
+    ViewData["Title"] = "Пользователь";
+}
+
+<div class="card" style="width: 18rem">
+    <img src="@Model.UserIcon" class="card-img-top" style="border-radius:50%; height:4rem; width:4rem; margin-left: 14px" alt="...">
+    <div class="card-body">
+        <h5 class="card-name">@Model.Name</h5>
+        <h5 class="card-text">@Model.Surname</h5>
+        <p class="card-surname">Почта: @Model.Email</p>
+    </div>
+</div>
